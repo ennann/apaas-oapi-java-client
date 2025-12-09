@@ -7,15 +7,36 @@ A Java SDK for aPaaS, ported from the Node.js implementation.
 - Maven 3+
 
 ## Installation
-Add the dependency to your project (after building/installing this SDK locally):
 
+### Option 1: JitPack (Recommended for GitHub)
+You can use [JitPack](https://jitpack.io) to install this library directly from GitHub.
+
+Step 1. Add the JitPack repository to your build file:
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+```
+
+Step 2. Add the dependency:
 ```xml
 <dependency>
-    <groupId>com.apaas</groupId>
-    <artifactId>apaas-sdk-java</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <groupId>com.github.ennann</groupId>
+    <artifactId>apaas-oapi-java-client</artifactId>
+    <version>main-SNAPSHOT</version>
 </dependency>
 ```
+
+### Option 2: Local Install
+Clone this repository and run:
+```bash
+mvn clean install
+```
+Then add the dependency as defined in `pom.xml`.
+
 
 ## Build
 To build the SDK and install it to your local Maven repository:
